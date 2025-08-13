@@ -1,11 +1,19 @@
-{
-  "RequestId": "REQ-1",
-  "Accounts": [
-    {"Id": "USR-102", "Name": "bob.jones"},
-    {"Id": "ADM-201", "Name": "admin.one"},
-    {"Id": "SVC-302", "Name": "svc_monitor"}
-  ],
-  "Subject": {
-    "Id": "USR-102"
-  }
-}
+[
+    {
+        "RequestId": "REQ-1",
+        "Accounts": "[{\"Id\": \"USR-102\", \"Name\": \"bob.jones\"}, {\"Id\": \"ADM-201\", \"Name\": \"admin.one\"}]",
+        "Subject": {
+            "Id": "USR-102"
+        }
+    },
+    {
+        "RequestId": "REQ-2",
+        "Accounts": [
+            {"Id": "SVC-302", "Name": "svc_monitor"},
+            {"Id": "USR-101", "Name": "alice.smith"}
+        ],
+        "Subject": {
+            "Id": "USR-101"
+        }
+    }
+]

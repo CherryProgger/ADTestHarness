@@ -7,7 +7,7 @@
                 "displayName": "Алиса Смит",
                 "locked": true,
                 "distinguishedName": "CN=Алиса Смит,OU=Users,DC=domain,DC=local",
-                "description": "Заблокирован IDM, 13.08.25, REQ-1"
+                "description": "Заблокирован IDM, 13.08.25, REQ-2"
             },
             {
                 "id": "USR-102",
