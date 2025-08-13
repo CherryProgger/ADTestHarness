@@ -1,0 +1,11 @@
+{
+  "RequestId": "REQ-1",
+  "Accounts": [
+    {"Id": "USR-102", "Name": "bob.jones"},
+    {"Id": "ADM-201", "Name": "admin.one"},
+    {"Id": "SVC-302", "Name": "svc_monitor"}
+  ],
+  "Subject": {
+    "Id": "USR-102"
+  }
+}

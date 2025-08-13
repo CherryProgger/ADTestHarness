@@ -1,0 +1,58 @@
+{
+    "DC=domain,DC=local": {
+        "OU=Users": [
+            {
+                "id": "USR-101",
+                "login": "alice.smith",
+                "displayName": "Алиса Смит",
+                "locked": true,
+                "distinguishedName": "CN=Алиса Смит,OU=Users,DC=domain,DC=local",
+                "description": "Заблокирован IDM, 13.08.25, REQ-1"
+            },
+            {
+                "id": "USR-102",
+                "login": "bob.jones",
+                "displayName": "Боб Джонс",
+                "locked": true,
+                "distinguishedName": "CN=Боб Джонс,OU=Users,DC=domain,DC=local",
+                "description": "Заблокирован IDM, 13.08.25, REQ-1"
+            }
+        ],
+        "OU=Admins": [
+            {
+                "id": "ADM-201",
+                "login": "admin.one",
+                "displayName": "Админ Один",
+                "description": "Главный администратор",
+                "locked": true,
+                "distinguishedName": "CN=Админ Один,OU=Admins,DC=domain,DC=local"
+            },
+            {
+                "id": "ADM-202",
+                "login": "admin.two",
+                "displayName": "Админ Два",
+                "description": null,
+                "locked": false,
+                "distinguishedName": "CN=Админ Два,OU=Admins,DC=domain,DC=local"
+            }
+        ],
+        "OU=ServiceAccounts": [
+            {
+                "id": "SVC-301",
+                "login": "svc_backup",
+                "displayName": "Служебная учетная запись резервного копирования",
+                "description": "Используется для бэкапов",
+                "locked": false,
+                "distinguishedName": "CN=svc_backup,OU=ServiceAccounts,DC=domain,DC=local"
+            },
+            {
+                "id": "SVC-302",
+                "login": "svc_monitor",
+                "displayName": "Служебная учетная запись мониторинга",
+                "description": null,
+                "locked": true,
+                "distinguishedName": "CN=svc_monitor,OU=ServiceAccounts,DC=domain,DC=local"
+            }
+        ]
+    }
+}
